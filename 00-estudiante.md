@@ -1,6 +1,6 @@
 # Datos del estudiante
 
-- **Apellido y nombre:**
+- **Apellido y nombre:** Seredisky Anabella
 - **Carrera:** Tecnicatura Superior en Preceptoría
-- **Cohorte / turno:**
+- **Cohorte / turno:**2025-mañana
 - **Fecha:**
